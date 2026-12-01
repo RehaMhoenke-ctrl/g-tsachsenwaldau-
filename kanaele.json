@@ -1,0 +1,42 @@
+{
+  "_stand": "2026-12-01",
+  "marke": "Gut Sachsenwaldau",
+  "kuerzel": null,
+  "_kuerzel_vorschlag": "GSW",
+  "webseite": {
+    "domain": null,
+    "_hinweis": "Keine eigene Webseite gefunden. Veraltete Verweise im Netz: die-pferdeakademie.de (wikimapia), foerdernundwohnen.de (stallbewertung.de)."
+  },
+  "instagram": null,
+  "facebook": null,
+  "google_unternehmensprofil": null,
+  "metricool": null,
+  "github": {
+    "repo": "RehaMhoenke-ctrl/g-tsachsenwaldau-"
+  },
+  "drive": {
+    "hauptordner": {
+      "name": "Gut Sachsen-Waldau",
+      "id": "1al9Y_hKTBHpoPdbCGqqmiy5VN4icans-"
+    },
+    "logo": {
+      "name": "Logo",
+      "id": "1TRcAhHXadQIGy23rN0GH9nx343hkcTY5"
+    },
+    "fotos_videos": {
+      "name": "Fotos und Videos",
+      "id": "1a4Obj7VB6BjE0PO4xO3mlHACojlarho7"
+    },
+    "positionierung": {
+      "name": "Positionierung",
+      "id": "1e9a0sbCP3dwPPZ_o7JcmNveuPnR6-Wor"
+    }
+  },
+  "eintraege_extern": [
+    {
+      "portal": "stall-frei.de",
+      "url": "https://www.stall-frei.de/stall/schleswig-holstein/reinbek/111383",
+      "stand": "2023-01-31"
+    }
+  ]
+}

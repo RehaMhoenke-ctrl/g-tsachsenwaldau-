@@ -1,0 +1,62 @@
+# Glossar Gut Sachsenwaldau
+# Stand: 2026-12-01
+# Eine Zeile je Begriff, genau so geschrieben, wie er immer erscheinen soll.
+# Die Video-Skills geben diese Liste beim Transkribieren als Vokabular mit,
+# die Grafik-Skills prüfen damit jede Slide. Zeilen mit # werden nicht gelesen.
+
+# Namen (Inhaberin, Team, Pferde, Partner, die genannt werden dürfen)
+# offen – bitte ergänzen
+
+# Betrieb, Marken, Angebote
+# Schreibweise noch offen (OFFENE-FRAGEN.md, Punkt 1) – Arbeitsname:
+Gut Sachsenwaldau
+Sachsenwaldau
+Vollpension
+Selbstversorger
+
+# Orte
+Reinbek
+Reinbek-Ohe
+Ohe
+Sachsenwald
+Bille
+Billetal
+Hamburg
+Schleswig-Holstein
+
+# Fachwörter (so geschrieben, wie der Betrieb sie schreibt)
+Offenstall
+Bewegungsstall
+Laufstall
+Außenbox
+Innenbox
+Paddock
+Sommerweide
+Winterwiese
+Heu ad libitum
+Islandpferd
+Gangpferd
+Wallachgruppe
+Stutengruppe
+Longierzirkel
+Bewegungshalle
+Wasserdurchritt
+Geländereiten
+Wanderreiten
+Distanzreiten
+Westernreiten
+Pensionspferd
+Reitbeteiligung
+Raufutter
+
+# Verhörer
+# falsch -> richtig   (was die Spracherkennung oft falsch hört)
+Sachsen Waldau -> Sachsenwaldau
+Sachsenwald Au -> Sachsenwaldau
+Oehe -> Ohe
+
+# Tabu
+# Wörter, die nie in Untertitel, Caption oder Grafik stehen dürfen
+# Nicht belegte Superlative zum Sachsenwald:
+Deutschlands größtes Waldgebiet
+Norddeutschlands größtes Waldgebiet
